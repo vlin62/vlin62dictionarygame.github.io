@@ -1,0 +1,98 @@
+/* Animation: Ghost up */
+@keyframes Ghost-up-motion {
+  from {
+    transform: translateY(0px);
+  }
+  to {
+    transform: translateY(-800px);
+  }
+}
+
+#Ghost-up {
+animation-name: Ghost-up-motion;
+animation-duration: 2.08s;
+animation-timing-function: ease;
+animation-iteration-count: infinite;
+}
+
+
+/* Animation: Ghost right */
+@keyframes Ghost-right-motion {
+  from {
+    transform: translateX(0px);
+  }
+  to {
+    transform: translateX(800px);
+  }
+}
+
+#Ghost-right {
+animation-name: Ghost-right-motion;
+animation-duration: 2.08s;
+animation-timing-function: ease;
+animation-iteration-count: infinite;
+}
+
+
+/* Animation:background ghosts flickering  */
+@keyframes ghost-flicker {
+  0%, 100% { 
+    opacity: 0.05; 
+  }
+
+  20% { 
+    opacity: 0.5; 
+  }
+
+  25% { 
+    opacity: 0.1; 
+  }
+
+  30% { 
+    opacity: 0.75; 
+  }
+
+  60% { 
+    opacity: 0.2; 
+  }
+
+  80% { 
+    opacity: 0.6; 
+  }
+}
+
+#Back-ghost-1 { 
+  animation: ghost-flicker 3.2s infinite ease-in-out; 
+}
+
+#Back-ghost-2 { 
+  animation: ghost-flicker 4.5s infinite ease-in-out 1.1s; 
+}
+
+#Back-ghost-3 { 
+  animation: ghost-flicker 2.8s infinite ease-in-out 0.5s; 
+}
+
+#Back-ghost-4 { 
+  animation: ghost-flicker 5.1s infinite ease-in-out 2s; 
+}
+
+#Back-ghost-5 { 
+  animation: ghost-flicker 3.9s infinite ease-in-out 1.5s; 
+}
+
+
+/* Clicking ghost-eyes make ghosts stop moving */
+#Ghost-eyes {
+  cursor: pointer;
+}
+
+svg.paused #Ghost-up,
+svg.paused #Ghost-right,
+svg.paused #Back-ghost-1,
+svg.paused #Back-ghost-2,
+svg.paused #Back-ghost-3,
+svg.paused #Back-ghost-4,
+svg.paused #Back-ghost-5 {
+  animation-play-state: paused;
+}
